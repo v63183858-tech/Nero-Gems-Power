@@ -1,3 +1,4 @@
+
 package com.nero.nerogemspower;
 
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
